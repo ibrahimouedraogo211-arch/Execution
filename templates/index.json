@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "image_banner": {
@@ -6,14 +15,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Image banner",
+            "heading": "Home Of The Gristle",
             "heading_size": "h0"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text": "",
             "text_style": "body"
           }
         },
@@ -35,109 +44,384 @@
         "button"
       ],
       "settings": {
+        "image": "shopify://shop_images/8059526f-19c9-4901-a9d8-9059596f1446.png",
         "image_overlay_opacity": 40,
         "image_height": "large",
+        "image_behavior": "none",
+        "gk_hero_bloom": true,
         "desktop_content_position": "bottom-center",
-        "show_text_box": false,
         "desktop_content_alignment": "center",
+        "show_text_box": false,
         "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
         "show_text_below": false
-      }
-    },
-    "rich_text": {
-      "type": "rich-text",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "Talk about your brand",
-            "heading_size": "h1"
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "text"
-      ],
-      "settings": {
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 0
       }
     },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
         "collection": "all",
         "products_to_show": 8,
+        "title": "The Latest Gristle",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
         "columns_desktop": 4,
-        "color_scheme": "scheme-1",
+        "enable_desktop_slider": false,
+        "full_width": false,
         "show_view_all": false,
-        "swipe_on_mobile": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
         "image_ratio": "adapt",
+        "image_shape": "default",
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
+        "quick_add": "none",
         "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 28,
         "padding_bottom": 36
       }
     },
-    "collage": {
-      "type": "collage",
+    "gk_tour_dates_home_dLWg9B": {
+      "type": "gk-tour-dates-home",
       "blocks": {
-        "collection-0": {
-          "type": "collection",
+        "show_9zeBQQ": {
+          "type": "show",
           "settings": {
-            "collection": ""
+            "show_date": "March 15, 2026",
+            "venue_name": "The Big Room",
+            "city_state": "Milwaukee, WI",
+            "ticket_url": "",
+            "is_sold_out": false
           }
         },
-        "product": {
-          "type": "product",
+        "show_aagr6E": {
+          "type": "show",
           "settings": {
-            "product": "",
-            "second_image": false
+            "show_date": "March 15, 2026",
+            "venue_name": "The Big Room",
+            "city_state": "Milwaukee, WI",
+            "ticket_url": "",
+            "is_sold_out": false
           }
         },
-        "collection-1": {
-          "type": "collection",
+        "show_biBwQG": {
+          "type": "show",
           "settings": {
-            "collection": ""
+            "show_date": "March 15, 2026",
+            "venue_name": "The Big Room",
+            "city_state": "Milwaukee, WI",
+            "ticket_url": "",
+            "is_sold_out": false
+          }
+        },
+        "show_rPncVR": {
+          "type": "show",
+          "settings": {
+            "show_date": "March 15, 2026",
+            "venue_name": "The Big Room",
+            "city_state": "Milwaukee, WI",
+            "ticket_url": "",
+            "is_sold_out": false
           }
         }
       },
       "block_order": [
-        "collection-0",
-        "product",
-        "collection-1"
+        "show_9zeBQQ",
+        "show_aagr6E",
+        "show_biBwQG",
+        "show_rPncVR"
       ],
+      "name": "GK Tour Dates Home",
       "settings": {
-        "heading": "Multimedia collage",
-        "heading_size": "h2",
-        "desktop_layout": "left",
-        "mobile_layout": "collage",
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "eyebrow": "Tour Dates",
+        "heading": "GREG KOCH DATES",
+        "subtext": "See upcoming dates below.",
+        "empty_text": "No upcoming dates. Check back soon.",
+        "more_label": "Show more dates",
+        "initial_visible": 3,
+        "reveal_step": 3,
+        "text_align": "left",
+        "bg_color": "#0d0d0d",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "gk_stream_follow_GVbNme": {
+      "type": "gk-stream-follow",
+      "blocks": {
+        "platform_link_q8HBBn": {
+          "type": "platform_link",
+          "settings": {
+            "column": "podcast",
+            "label": "Apple Podcasts",
+            "url": "https://podcasts.apple.com/us/podcast/chewing-the-gristle-with-greg-koch/id1525643497"
+          }
+        },
+        "platform_link_mLmVKg": {
+          "type": "platform_link",
+          "settings": {
+            "column": "podcast",
+            "label": "Buzzprout",
+            "url": "https://www.buzzsprout.com/1246721"
+          }
+        },
+        "platform_link_exYqQe": {
+          "type": "platform_link",
+          "settings": {
+            "column": "podcast",
+            "label": "Spotify Podcasts",
+            "url": "https://open.spotify.com/show/0J5kQaxZPd1iKqT3Vfzirc"
+          }
+        },
+        "platform_link_BQXf4F": {
+          "type": "platform_link",
+          "settings": {
+            "column": "podcast",
+            "label": "Deezer Podcasts",
+            "url": "https://www.deezer.com/us/show/1572042"
+          }
+        },
+        "platform_link_NYRx3L": {
+          "type": "platform_link",
+          "settings": {
+            "column": "watch_live",
+            "label": "YouTube",
+            "url": "https://www.youtube.com/@GregKochMusic/streams"
+          }
+        },
+        "platform_link_gTtWaD": {
+          "type": "platform_link",
+          "settings": {
+            "column": "watch_live",
+            "label": "Facebook",
+            "url": "https://www.facebook.com/GregKochMusic"
+          }
+        },
+        "platform_link_GLRmRE": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_kmt",
+            "label": "Spotify",
+            "url": "https://open.spotify.com/artist/0S1IwDW6PhPmAuC9jtOo1L"
+          }
+        },
+        "platform_link_GjRh34": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_kmt",
+            "label": "Apple Music",
+            "url": "https://music.apple.com/us/artist/koch-marshall-trio/1325215495"
+          }
+        },
+        "platform_link_YwtxXf": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_kmt",
+            "label": "YouTube Music",
+            "url": "https://music.youtube.com/channel/UCOCLy0S38jVy35han88h_JA"
+          }
+        },
+        "platform_link_aNzFB3": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "Spotify",
+            "url": "https://open.spotify.com/artist/5Y6wPwVr2krTASRASpMLsC",
+            "icon": "shopify://shop_images/Spotify-Icon-Logo.wine.svg"
+          }
+        },
+        "platform_link_EbDTxj": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "Apple Music",
+            "url": "https://music.apple.com/us/artist/greg-koch/5517890"
+          }
+        },
+        "platform_link_wR9JCm": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "YouTube Music",
+            "url": "https://music.youtube.com/channel/UCX3rdX9oHrDLxb8Ql74Gwaw"
+          }
+        },
+        "platform_link_ytJhCB": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "BandCamp",
+            "url": "https://gregkoch.bandcamp.com/album/live-on-the-radio-volume-2"
+          }
+        },
+        "platform_link_BpyBqF": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "Deezer",
+            "url": "https://www.deezer.com/us/artist/386838"
+          }
+        },
+        "platform_link_iJMtQK": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "Tidal",
+            "url": "https://tidal.com/artist/4515825"
+          }
+        },
+        "platform_link_jtx7X4": {
+          "type": "platform_link",
+          "settings": {
+            "column": "stream_greg",
+            "label": "Amazon Music",
+            "url": "https://www.amazon.com/music/player/artists/B0013QS4NU/greg-koch?shoppingPortalEnabled=true"
+          }
+        },
+        "follow_link_DkFUcd": {
+          "type": "follow_link",
+          "settings": {
+            "label": "Instagram",
+            "url": "https://www.instagram.com/gregkochmusic"
+          }
+        },
+        "follow_link_FNhrbc": {
+          "type": "follow_link",
+          "settings": {
+            "label": "FaceBook",
+            "url": "https://www.facebook.com/GregKochMusic"
+          }
+        },
+        "follow_link_wEcgbq": {
+          "type": "follow_link",
+          "settings": {
+            "label": "Youtube",
+            "url": "https://www.youtube.com/c/GregKochMusic"
+          }
+        },
+        "follow_link_jhpL4B": {
+          "type": "follow_link",
+          "settings": {
+            "label": "X",
+            "url": "https://x.com/Mansqwatch"
+          }
+        },
+        "follow_link_pbGjwr": {
+          "type": "follow_link",
+          "settings": {
+            "label": "Tiktok",
+            "url": "https://www.tiktok.com/@gregkochofficial"
+          }
+        }
+      },
+      "block_order": [
+        "platform_link_q8HBBn",
+        "platform_link_mLmVKg",
+        "platform_link_exYqQe",
+        "platform_link_BQXf4F",
+        "platform_link_NYRx3L",
+        "platform_link_gTtWaD",
+        "platform_link_GLRmRE",
+        "platform_link_GjRh34",
+        "platform_link_YwtxXf",
+        "platform_link_aNzFB3",
+        "platform_link_EbDTxj",
+        "platform_link_wR9JCm",
+        "platform_link_ytJhCB",
+        "platform_link_BpyBqF",
+        "platform_link_iJMtQK",
+        "platform_link_jtx7X4",
+        "follow_link_DkFUcd",
+        "follow_link_FNhrbc",
+        "follow_link_wEcgbq",
+        "follow_link_jhpL4B",
+        "follow_link_pbGjwr"
+      ],
+      "name": "GK Stream + Follow",
+      "settings": {
+        "eyebrow": "LISTEN & CONNECT",
+        "heading": "STREAM + FOLLOW",
+        "subtext": "Find Greg Koch on every platform.",
+        "col_1_title": "STREAM GREG",
+        "col_2_title": "STREAM KMT",
+        "col_3_title": "PODCAST",
+        "col_4_title": "LIVE STREAMS",
+        "follow_heading": "FOLLOW",
+        "show_icons": false,
+        "show_dividers": true,
+        "empty_column_text": "Add links for this column in the section blocks.",
+        "pad_y": 72,
+        "bg_color": "#0d0d0d",
+        "text_color": "#ffffff"
+      }
+    },
+    "gk_featured_gristle_w9Up6E": {
+      "type": "gk-featured-gristle",
+      "blocks": {
+        "card_gPVNAw": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/lessons-cover_orig.jpg",
+            "label": "Lessons",
+            "title": "Virtual Lessons",
+            "description": "One-on-one virtual guitar lessons with Greg Koch via Zoom.",
+            "button_label": "BOOK NOW",
+            "link": ""
+          }
+        },
+        "card_JPQw3d": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/homepage-digital-lessons_orig.jpg",
+            "label": "On Demand",
+            "title": "On-Demand Courses",
+            "description": "Self-paced video courses covering technique, tone, and more.",
+            "button_label": "BROWSE COURSES",
+            "link": ""
+          }
+        },
+        "card_xDpydz": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3CWSPtHqKbKH5WNFR9g6Rn.jpg",
+            "label": "TrueFire",
+            "title": "TrueFire Courses",
+            "description": "Full-length instructional courses on the TrueFire platform.",
+            "button_label": "VIEW ON TRUEFIRE",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_gPVNAw",
+        "card_JPQw3d",
+        "card_xDpydz"
+      ],
+      "name": "GK Featured Gristle",
+      "settings": {
+        "bg_color": "#0d0d0d",
+        "eyebrow": "Learn from the Gristleman",
+        "heading": "FEATURED GRISTLE",
+        "subtext": "Lessons, courses, and on-demand content from Greg Koch.",
+        "text_alignment": "center",
+        "columns_desktop": "3",
+        "image_ratio": "16/9",
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
     "video": {
       "type": "video",
       "settings": {
         "heading": "",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "description": "",
         "full_width": false,
         "color_scheme": "scheme-1",
@@ -152,7 +436,7 @@
           "type": "column",
           "settings": {
             "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "link_label": "",
             "link": ""
           }
@@ -161,7 +445,7 @@
           "type": "column",
           "settings": {
             "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "link_label": "",
             "link": ""
           }
@@ -170,7 +454,7 @@
           "type": "column",
           "settings": {
             "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "link_label": "",
             "link": ""
           }
@@ -186,14 +470,116 @@
         "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
         "columns_desktop": 3,
         "column_alignment": "center",
         "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
         "color_scheme": "scheme-1",
         "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "gk_spotify_embed_k4K4EF": {
+      "type": "gk-spotify-embed",
+      "name": "GK Spotify Embed",
+      "settings": {
+        "enable_animation": true,
+        "eyebrow": ".",
+        "heading": "Listen on Spotify",
+        "subheading": ".",
+        "embed_src": "https://open.spotify.com/embed/artist/5Y6wPwVr2krTASRASpMLsC?utm_source=generator",
+        "open_url": "https://open.spotify.com/artist/5Y6wPwVr2krTASRASpMLsC",
+        "show_open_button": true,
+        "height": 352,
+        "accent": "#e8690a",
+        "padding_top": 44,
+        "padding_bottom": 52
+      }
+    },
+    "gk_sponsors_RgU39c": {
+      "type": "gk-sponsors",
+      "blocks": {
+        "sponsor_Dm49jt": {
+          "type": "sponsor",
+          "settings": {
+            "logo": "shopify://shop_images/ChatGPT_Image_Feb_25_2026_10_12_11_AM.png",
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        },
+        "sponsor_cTyXDJ": {
+          "type": "sponsor",
+          "settings": {
+            "logo": "shopify://shop_images/ChatGPT_Image_Feb_25_2026_10_13_52_AM.png",
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        },
+        "sponsor_4ik4ji": {
+          "type": "sponsor",
+          "settings": {
+            "logo": "shopify://shop_images/ChatGPT_Image_Feb_25_2026_10_16_45_AM.png",
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        },
+        "sponsor_NFAMKW": {
+          "type": "sponsor",
+          "settings": {
+            "logo": "shopify://shop_images/ChatGPT_Image_Feb_25_2026_10_19_23_AM.png",
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        },
+        "sponsor_bBEEPy": {
+          "type": "sponsor",
+          "settings": {
+            "logo": "shopify://shop_images/ChatGPT_Image_Feb_25_2026_10_32_53_AM.png",
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        },
+        "sponsor_7DTkG6": {
+          "type": "sponsor",
+          "settings": {
+            "label": ".",
+            "url": "",
+            "open_new": true,
+            "nofollow": false
+          }
+        }
+      },
+      "block_order": [
+        "sponsor_Dm49jt",
+        "sponsor_cTyXDJ",
+        "sponsor_4ik4ji",
+        "sponsor_NFAMKW",
+        "sponsor_bBEEPy",
+        "sponsor_7DTkG6"
+      ],
+      "name": "GK Sponsors",
+      "settings": {
+        "heading": "Sponsors",
+        "show_labels": false,
+        "accent": "#E8690A",
+        "columns_desktop": 6,
+        "columns_tablet": 4,
+        "columns_mobile": 2,
+        "gap": 16,
+        "logo_height": 34,
         "padding_top": 36,
         "padding_bottom": 36
       }
@@ -201,10 +587,13 @@
   },
   "order": [
     "image_banner",
-    "rich_text",
     "featured_collection",
-    "collage",
+    "gk_tour_dates_home_dLWg9B",
+    "gk_stream_follow_GVbNme",
+    "gk_featured_gristle_w9Up6E",
     "video",
-    "multicolumn"
+    "multicolumn",
+    "gk_spotify_embed_k4K4EF",
+    "gk_sponsors_RgU39c"
   ]
 }
