@@ -1,0 +1,31 @@
+{%- comment -%}
+  snippets/gk-bandsintown-embed.liquid
+  Renders the Bandsintown widget initializer element and loader script.
+  All CSS and JS are handled by the calling section file.
+
+  Required variables:
+    bit_artist     {string}  Artist name exactly as listed on Bandsintown
+{%- endcomment -%}
+
+<a
+  class="bit-widget-initializer"
+  data-artist-name="{{ bit_artist | escape }}"
+  data-display-limit="50"
+  data-background-color="transparent"
+  data-text-color="#ffffff"
+  data-link-color="#ff6a00"
+  data-link-text-color="#0b0b0b"
+  data-separator-color="rgba(255,255,255,0.08)"
+  data-font="inherit"
+  data-auto-style="false"
+  data-display-past-dates="false"
+  data-display-local-dates="false"
+  data-locale="en"
+  data-layout="standard"
+  data-display-lineup="false"
+  data-display-start-time="false"
+  data-social-share-icon="false"
+  data-widget-width="100%"
+></a>
+
+<script charset="utf-8" src="https://widget.bandsintown.com/main.min.js"></script>
