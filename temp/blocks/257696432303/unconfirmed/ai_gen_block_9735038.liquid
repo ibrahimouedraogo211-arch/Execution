@@ -1,0 +1,611 @@
+{% doc %}
+  @prompt
+    Create a compact "As Seen On" homepage section for a Shopify drag brand called Ester Flonaze. It should feel glamorous, slightly gaudy in a tasteful drag way, credible and full of personality. Keep it smallish — don't let it take up too much vertical space.
+    
+    COPY (USE EXACTLY):
+    - Headline: "Granny's Been Around"
+    - Subheadline: "As Seen On"
+    
+    BACKGROUND:
+    - Deep purple gradient: #1A1A2E → #2a1f3d
+    - Add subtle sparkle/glow texture overlay (very subtle radial gradients or CSS dots in gold/purple at low opacity)
+    - No flat or white backgrounds
+    
+    HEADLINE STYLING:
+    - Font: Playfair Display Bold (import from Google Fonts)
+    - Large, centered
+    - Subtle gold glow or accent (#D4AF37)
+    
+    SUBHEADLINE STYLING:
+    - Smaller than headline, centered
+    - Slight letter spacing (0.1em)
+    - Clean and elegant, color: #C15CCF or soft gold
+    
+    LOGO MARQUEE (MOST IMPORTANT):
+    - Horizontal infinite auto-scrolling marquee row (CSS animation, seamless loop)
+    - Logos added as editable image blocks in Shopify Theme Editor (image picker fields, minimum 6 blocks)
+    - All logos same consistent height, evenly spaced
+    - Default state: grayscale, 75% opacity
+    - Hover: pause animation, fade to full color, slight brightness increase
+    - Smooth, slow scroll speed — not frantic
+    
+    GOLD DIVIDER:
+    - Thin gold line (#D4AF37) above the logo row
+    - Subtle glow effect
+    
+    LAYOUT:
+    - Subheadline at top, then headline, then gold divider, then scrolling logos
+    - Everything centered
+    - Compact vertical padding — section should feel tight and purposeful, not sprawling
+    
+    MOBILE:
+    - Marquee scroll continues smoothly on mobile
+    - Logos maintain spacing and readability
+    - Strong visual hierarchy
+    
+    VIBE: "She's legit and she's fabulous." Drag performer meets media credibility. Clean but with personality. Dawn-compatible Shopify section.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+{% style %}
+  .ai-as-seen-on-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    background: linear-gradient(180deg, {{ block.settings.gradient_start }} 0%, {{ block.settings.gradient_end }} 100%);
+    position: relative;
+    overflow: hidden;
+    padding: {{ block.settings.padding_top }}px 20px {{ block.settings.padding_bottom }}px;
+  }
+
+  .ai-as-seen-on-{{ ai_gen_id }}::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(circle at 20% 30%, {{ block.settings.sparkle_color_1 }} 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, {{ block.settings.sparkle_color_2 }} 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, {{ block.settings.sparkle_color_1 }} 0%, transparent 60%);
+    opacity: {{ block.settings.sparkle_opacity }};
+    pointer-events: none;
+  }
+
+  .ai-as-seen-on-container-{{ ai_gen_id }} {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .ai-as-seen-on-subheadline-{{ ai_gen_id }} {
+    font-size: {{ block.settings.subheadline_size }}px;
+    color: {{ block.settings.subheadline_color }};
+    text-align: center;
+    margin: 0 0 {{ block.settings.subheadline_spacing }}px;
+    letter-spacing: {{ block.settings.subheadline_letter_spacing }};
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+
+  .ai-as-seen-on-headline-{{ ai_gen_id }} {
+    font-family: 'Playfair Display', serif;
+    font-size: {{ block.settings.headline_size }}px;
+    color: {{ block.settings.headline_color }};
+    text-align: center;
+    margin: 0 0 {{ block.settings.headline_spacing }}px;
+    font-weight: 700;
+    text-shadow: 0 0 {{ block.settings.headline_glow }}px {{ block.settings.headline_glow_color }};
+  }
+
+  .ai-as-seen-on-divider-{{ ai_gen_id }} {
+    height: {{ block.settings.divider_thickness }}px;
+    background: {{ block.settings.divider_color }};
+    margin: 0 auto {{ block.settings.divider_spacing }}px;
+    max-width: {{ block.settings.divider_width }}%;
+    box-shadow: 0 0 {{ block.settings.divider_glow }}px {{ block.settings.divider_color }};
+  }
+
+  .ai-as-seen-on-marquee-wrapper-{{ ai_gen_id }} {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+
+  .ai-as-seen-on-marquee-{{ ai_gen_id }} {
+    display: flex;
+    gap: {{ block.settings.logo_spacing }}px;
+    animation: ai-as-seen-on-scroll-{{ ai_gen_id }} {{ block.settings.scroll_speed }}s linear infinite;
+    will-change: transform;
+  }
+
+  .ai-as-seen-on-marquee-{{ ai_gen_id }}:hover {
+    animation-play-state: paused;
+  }
+
+  .ai-as-seen-on-logo-item-{{ ai_gen_id }} {
+    flex-shrink: 0;
+    height: {{ block.settings.logo_height }}px;
+    display: flex;
+    align-items: center;
+    transition: all 0.4s ease;
+  }
+
+  .ai-as-seen-on-logo-item-{{ ai_gen_id }} img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: {{ block.settings.logo_opacity }};
+    transition: all 0.4s ease;
+  }
+
+  .ai-as-seen-on-marquee-{{ ai_gen_id }}:hover .ai-as-seen-on-logo-item-{{ ai_gen_id }} img {
+    filter: grayscale(0%);
+    opacity: 1;
+    filter: brightness({{ block.settings.logo_hover_brightness }});
+  }
+
+  .ai-as-seen-on-logo-placeholder-{{ ai_gen_id }} {
+    width: 150px;
+    height: {{ block.settings.logo_height }}px;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.3);
+    font-size: 12px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 4px;
+  }
+
+  @keyframes ai-as-seen-on-scroll-{{ ai_gen_id }} {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-as-seen-on-{{ ai_gen_id }} {
+      padding: {{ block.settings.padding_top | times: 0.7 }}px 16px {{ block.settings.padding_bottom | times: 0.7 }}px;
+    }
+
+    .ai-as-seen-on-headline-{{ ai_gen_id }} {
+      font-size: {{ block.settings.headline_size | times: 0.6 }}px;
+    }
+
+    .ai-as-seen-on-subheadline-{{ ai_gen_id }} {
+      font-size: {{ block.settings.subheadline_size | times: 0.8 }}px;
+    }
+
+    .ai-as-seen-on-logo-item-{{ ai_gen_id }} {
+      height: {{ block.settings.logo_height | times: 0.7 }}px;
+    }
+  }
+{% endstyle %}
+
+<as-seen-on-{{ ai_gen_id }} class="ai-as-seen-on-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-as-seen-on-container-{{ ai_gen_id }}">
+    <div class="ai-as-seen-on-subheadline-{{ ai_gen_id }}">
+      As Seen On
+    </div>
+
+    <h2 class="ai-as-seen-on-headline-{{ ai_gen_id }}">
+      Granny's Been Around
+    </h2>
+
+    <div class="ai-as-seen-on-divider-{{ ai_gen_id }}"></div>
+
+    <div class="ai-as-seen-on-marquee-wrapper-{{ ai_gen_id }}">
+      <div class="ai-as-seen-on-marquee-{{ ai_gen_id }}">
+        {% for i in (1..10) %}
+          {% assign logo_key = 'logo_' | append: i %}
+          {% assign logo = block.settings[logo_key] %}
+          {% if logo %}
+            <div class="ai-as-seen-on-logo-item-{{ ai_gen_id }}">
+              <img
+                src="{{ logo | image_url: width: 400 }}"
+                alt="{{ logo.alt | default: 'Media logo' | escape }}"
+                loading="lazy"
+                width="{{ logo.width }}"
+                height="{{ logo.height }}"
+              >
+            </div>
+          {% else %}
+            <div class="ai-as-seen-on-logo-item-{{ ai_gen_id }}">
+              <div class="ai-as-seen-on-logo-placeholder-{{ ai_gen_id }}">
+                Add logo {{ i }}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% for i in (1..10) %}
+          {% assign logo_key = 'logo_' | append: i %}
+          {% assign logo = block.settings[logo_key] %}
+          {% if logo %}
+            <div class="ai-as-seen-on-logo-item-{{ ai_gen_id }}">
+              <img
+                src="{{ logo | image_url: width: 400 }}"
+                alt="{{ logo.alt | default: 'Media logo' | escape }}"
+                loading="lazy"
+                width="{{ logo.width }}"
+                height="{{ logo.height }}"
+              >
+            </div>
+          {% else %}
+            <div class="ai-as-seen-on-logo-item-{{ ai_gen_id }}">
+              <div class="ai-as-seen-on-logo-placeholder-{{ ai_gen_id }}">
+                Add logo {{ i }}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</as-seen-on-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class AsSeenOn{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        this.adjustMarqueeSpeed();
+      }
+
+      adjustMarqueeSpeed() {
+        const marquee = this.querySelector('.ai-as-seen-on-marquee-{{ ai_gen_id }}');
+        if (!marquee) return;
+
+        const items = marquee.querySelectorAll('.ai-as-seen-on-logo-item-{{ ai_gen_id }}');
+        if (items.length === 0) return;
+      }
+    }
+
+    customElements.define('as-seen-on-{{ ai_gen_id }}', AsSeenOn{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "As seen on",
+  "tag": null,
+  "class": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "color",
+      "id": "gradient_start",
+      "label": "Gradient start",
+      "default": "#1A1A2E"
+    },
+    {
+      "type": "color",
+      "id": "gradient_end",
+      "label": "Gradient end",
+      "default": "#2a1f3d"
+    },
+    {
+      "type": "color",
+      "id": "sparkle_color_1",
+      "label": "Sparkle color 1",
+      "default": "#D4AF37"
+    },
+    {
+      "type": "color",
+      "id": "sparkle_color_2",
+      "label": "Sparkle color 2",
+      "default": "#9B59B6"
+    },
+    {
+      "type": "range",
+      "id": "sparkle_opacity",
+      "min": 0,
+      "max": 0.5,
+      "step": 0.1,
+      "label": "Sparkle opacity",
+      "default": 0.1
+    },
+    {
+      "type": "header",
+      "content": "Headline"
+    },
+    {
+      "type": "range",
+      "id": "headline_size",
+      "min": 24,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Size",
+      "default": 48
+    },
+    {
+      "type": "color",
+      "id": "headline_color",
+      "label": "Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "headline_glow_color",
+      "label": "Glow color",
+      "default": "#D4AF37"
+    },
+    {
+      "type": "range",
+      "id": "headline_glow",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Glow intensity",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "headline_spacing",
+      "min": 10,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom spacing",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Subheadline"
+    },
+    {
+      "type": "range",
+      "id": "subheadline_size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Size",
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "subheadline_color",
+      "label": "Color",
+      "default": "#C15CCF"
+    },
+    {
+      "type": "select",
+      "id": "subheadline_letter_spacing",
+      "label": "Letter spacing",
+      "options": [
+        {
+          "value": "0em",
+          "label": "None"
+        },
+        {
+          "value": "0.05em",
+          "label": "Tight"
+        },
+        {
+          "value": "0.1em",
+          "label": "Normal"
+        },
+        {
+          "value": "0.15em",
+          "label": "Wide"
+        }
+      ],
+      "default": "0.1em"
+    },
+    {
+      "type": "range",
+      "id": "subheadline_spacing",
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom spacing",
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "Divider"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Color",
+      "default": "#D4AF37"
+    },
+    {
+      "type": "range",
+      "id": "divider_thickness",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Thickness",
+      "default": 1
+    },
+    {
+      "type": "range",
+      "id": "divider_width",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Width",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "divider_glow",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Glow intensity",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "divider_spacing",
+      "min": 10,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom spacing",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Logo marquee"
+    },
+    {
+      "type": "range",
+      "id": "logo_height",
+      "min": 30,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Logo height",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "logo_spacing",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Logo spacing",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "logo_opacity",
+      "min": 0.5,
+      "max": 1,
+      "step": 0.1,
+      "label": "Default opacity",
+      "default": 0.5
+    },
+    {
+      "type": "range",
+      "id": "logo_hover_brightness",
+      "min": 1,
+      "max": 1.5,
+      "step": 0.1,
+      "label": "Hover brightness",
+      "default": 1.1
+    },
+    {
+      "type": "range",
+      "id": "scroll_speed",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "s",
+      "label": "Scroll speed",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Logos"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_1",
+      "label": "Logo 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_2",
+      "label": "Logo 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_3",
+      "label": "Logo 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_4",
+      "label": "Logo 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_5",
+      "label": "Logo 5"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_6",
+      "label": "Logo 6"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_7",
+      "label": "Logo 7"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_8",
+      "label": "Logo 8"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_9",
+      "label": "Logo 9"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_10",
+      "label": "Logo 10"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 40
+    }
+  ],
+  "presets": [
+    {
+      "name": "As seen on"
+    }
+  ]
+}
+{% endschema %}
